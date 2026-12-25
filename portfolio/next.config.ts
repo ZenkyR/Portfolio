@@ -4,9 +4,7 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   compress: true,
   poweredByHeader: false,
-  images: {
-    formats: ["image/avif", "image/webp"],
-  },
+  images: { unoptimized: true, localPatterns: [], remotePatterns: [] },
 };
 
 export default nextConfig;
